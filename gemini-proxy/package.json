@@ -1,0 +1,15 @@
+package.json
+{
+  "name": "gemini-vercel-proxy",
+  "version": "1.0.0",
+  "description": "A simple Node.js proxy for the Gemini API hosted on Vercel.",
+  "main": "api/generate.js",
+  "scripts": {
+    "start": "node api/generate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.6.7"
+  }
+}
